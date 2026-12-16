@@ -17,3 +17,6 @@ Again here if target is moving continously then what needs to be adopted.
 This article systematically dissects the fundamental mechanisms and performance benefits of LLMs-enhanced methodologies. 
 Then, we also identify key challenges, such as the scarcity of high-quality multimodal data and security vulnerabilities, 
 and also outline what valuable future research directions for the development of future intelligent ISAC systems.
+
+Today, for 6G we're interested in applying prediction mechanism to resource allocation management by extracting data 
+attributes, focusing on ISAC related contexts of the trajectory and velocity and making the resource allocating decisions.
