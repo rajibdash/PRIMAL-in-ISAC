@@ -21,7 +21,7 @@ and also outline what valuable future research directions for the development of
 Today, for 6G we're interested in applying prediction mechanism to resource allocation management by extracting data 
 attributes, focusing on ISAC related contexts of the trajectory and velocity and making the resource allocating decisions.
 
-However, the "_Predictive Intelligent Resource Allocation_" management would have some Trigger Mechanism, an Optimization Engine, 
+However, the "_Predictive Intelligent Resource Allocation_" management would have some trigger mechanism, an optimization engine, 
 having high mobility performance, and sensing-communications trade-off features. Those can be based on below items:
 * Anticipates future states via trajectory and traffic forecasting.
 * AI/ML, Deep Reinforcement Learning (DRL), RL and Digital Twins.
